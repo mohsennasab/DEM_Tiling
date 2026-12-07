@@ -1,0 +1,14 @@
+# Environment for ffrd-grid-tiling and the two DEM tilers in scripts/.
+# The conda packages are the dependencies in ffrd-grid-tiling/pyproject.toml.
+# terrio is on PyPI only.
+name: dem-tiling
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - geopandas>=1.1.2
+  - pyarrow>=23.0.1
+  - rasterio>=1.5.0
+  - pip
+  - pip:
+      - terrio==0.12.0

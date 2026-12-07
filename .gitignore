@@ -1,0 +1,14 @@
+# DEMs, tiles, tile schemes made for a study and comparison results stay outside
+# the repository (see README). These patterns stop them being added by mistake.
+*.tif
+*.tif.*
+*.tfw
+*.ovr
+*.zip
+*.vrt
+/results/
+/work/
+
+# Python
+__pycache__/
+*.py[cod]
